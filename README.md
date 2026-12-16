@@ -4,9 +4,11 @@
 
 **[View my portfolio →](https://portfolio-indol-gamma-6pgrxbnt7h.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/farhan-shaikh-27n11/)
 
-## HighLevel implementation and technical operations
+## GoHighLevel implementation and CRM automation
 
-I lead a five-person technical team at Mianro Systems, consult on GoHighLevel booking and enrollment workflows, and build CRM tools. My background spans HighLevel technical support, compliance product support at Rippling, and founding operations and growth at Glow Up.
+I implement GoHighLevel booking, pipeline and automation systems for US clients as a freelance consultant, and build CRM tools. Before that I led a five-person technical team at Mianro Systems (2026), worked in technical support at HighLevel, handled 2,000+ compliance cases at Rippling with 100% CSAT, and ran founding operations at Glow Up.
+
+**Certifications:** HighLevel Certified Admin · HighLevel Support Agent Diploma (2026)
 
 | Where I work | What I do |
 | --- | --- |
@@ -79,6 +81,6 @@ These tools reflect the projects above; responsibilities and depth vary by proje
 
 ## Roles / Problems I'm Interested In
 
-Technical Operations · Technical Implementation · AI Automation / Operations · CRM & Business Systems · Product Delivery · Founder-led technical operations
+GoHighLevel Implementation · CRM / Automation Specialist · Client Onboarding & Implementation · Technical Support for CRM platforms · Freelance and contract GHL builds (remote)
 
 I’m interested in messy workflows, disconnected tools, and ambiguous requirements that need someone to turn them into an operable system.
