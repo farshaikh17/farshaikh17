@@ -1,8 +1,10 @@
 # Farhan Shaikh
 
-<img src="https://portfolio-indol-gamma-6pgrxbnt7h.vercel.app/farhan.webp" alt="Farhan Shaikh" width="152">
+<img src="https://portfolio-indol-gamma-6pgrxbnt7h.vercel.app/avatar.webp" alt="Farhan Shaikh" width="120">
 
-**[View my portfolio →](https://portfolio-indol-gamma-6pgrxbnt7h.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/farhan-shaikh-27n11/)
+**[View my portfolio](https://portfolio-indol-gamma-6pgrxbnt7h.vercel.app/)** · [Download CV](https://portfolio-indol-gamma-6pgrxbnt7h.vercel.app/Farhan_Shaikh_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/farhan-shaikh-27n11/) · farshaikh17@gmail.com
+
+Available now for remote full-time, contract or freelance GoHighLevel work, any time zone.
 
 ## GoHighLevel implementation and CRM automation
 
